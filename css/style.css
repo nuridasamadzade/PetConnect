@@ -1,0 +1,1469 @@
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9f6;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #34785b;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.login-btn {
+    background-color: #34785b;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+/* Hero section */
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #dff1e5,
+        #f5f5e9
+    );
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #285b43;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #34785b;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+}
+
+/* Features */
+.features {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    margin-bottom: 35px;
+    color: #285b43;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    color: #34785b;
+}
+
+.feature-card p {
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    background-color: #285b43;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+/* Login page */
+.login-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.login-card {
+    background-color: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
+
+.login-card h1 {
+    color: #285b43;
+    margin-bottom: 10px;
+}
+
+.login-card > p {
+    margin-bottom: 25px;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.login-card input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.login-card button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.register-text {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register-text a {
+    color: #34785b;
+}
+
+/* Sign Up page */
+
+#signupForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#signupForm input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#signupForm input:focus {
+    outline: none;
+    border-color: #34785b;
+}
+
+#signupForm button {
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+#signupMessage {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Dashboard */
+
+
+/* Dashboard */
+
+.dashboard-body {
+    display: block;
+    min-height: 100vh;
+    background-color: #f8f9f6;
+}
+
+/* Top Navigation Bar */
+
+.top-navbar {
+    width: 100%;
+    min-height: 75px;
+    background-color: #263b32;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.navbar-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar-links a:hover {
+    color: #a8d5b5;
+}
+
+/* Logout button */
+
+.logout-btn {
+    margin-top: 0;
+    padding: 10px 16px;
+    background-color: #4d765e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Main area */
+
+.dashboard-main {
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+    min-width: 0;
+}
+
+/* Welcome section */
+
+.welcome-section {
+    background: linear-gradient(135deg, #dff1e5, #f5f5e9);
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 35px;
+}
+
+.welcome-section h1 {
+    color: #285b43;
+    margin-bottom: 12px;
+}
+
+/* Dashboard sections */
+
+.dashboard-section {
+    margin-bottom: 40px;
+}
+
+.dashboard-section h2 {
+    color: #285b43;
+    margin-bottom: 20px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.add-btn {
+    background-color: #34785b;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Cards */
+
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.dashboard-card,
+.post-card,
+.place-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.dashboard-card {
+    width: 200px;
+    text-align: center;
+}
+
+.pet-placeholder {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.dashboard-card h3 {
+    color: #34785b;
+    margin-bottom: 8px;
+}
+
+.post-card {
+    margin-bottom: 15px;
+}
+
+.post-card h3 {
+    color: #34785b;
+    margin-bottom: 12px;
+}
+
+.post-card p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.post-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.place-card {
+    max-width: 500px;
+}
+
+.place-card h3 {
+    margin-bottom: 12px;
+    color: #34785b;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+    .top-navbar {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .navbar-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .dashboard-main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+/* Add Pet Form */
+
+.pet-form-card {
+    background-color: white;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.pet-form-card h3 {
+    color: #285b43;
+    margin-bottom: 20px;
+}
+
+.pet-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.pet-form-card input,
+.pet-form-card select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.pet-form-card input:focus,
+.pet-form-card select:focus {
+    outline: none;
+    border-color: #34785b;
+}
+
+.pet-form-card button {
+    padding: 12px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.pet-form-card button[type="button"] {
+    background-color: #eee;
+    border: none;
+}
+
+.pet-image {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.pet-card-delete {
+    margin-top: 12px;
+    padding: 8px 12px;
+    background-color: #fce8e8;
+    color: #b33b3b;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Individual Pet Profile */
+
+.pet-profile-section {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.pet-profile-card {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.pet-profile-card h1 {
+    color: #285b43;
+    margin: 20px 0;
+}
+
+.pet-profile-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.pet-profile-placeholder {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #e5f2e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    margin: auto;
+}
+
+.pet-information {
+    background-color: #f8f9f6;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    margin: 25px 0;
+}
+
+.pet-information p {
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.pet-information p:last-child {
+    margin-bottom: 0;
+}
+
+
+
+/* Pet Service Details Page */
+
+.service-details-section {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.service-details-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.service-details-card h1 {
+    color: #263b32;
+    margin-bottom: 20px;
+}
+
+.service-details-card p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.service-details-card .primary-btn {
+    display: inline-block;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* USER PROFILE PAGE */
+
+.profile-section {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profile-card h1 {
+    color: #263b32;
+    margin-bottom: 10px;
+}
+
+.profile-card > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Profile photo */
+
+.profile-picture-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.profile-photo-placeholder {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: #e8f0eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    overflow: hidden;
+}
+
+.profile-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-picture-section label {
+    color: #315b46;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.profile-picture-section input {
+    max-width: 230px;
+}
+
+/* Form fields */
+
+.profile-card .form-group {
+    margin-bottom: 20px;
+}
+
+.profile-card .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263b32;
+    font-weight: 600;
+}
+
+.profile-card .form-group input,
+.profile-card .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.profile-card .form-group textarea {
+    resize: vertical;
+}
+
+.profile-card .form-group input:focus,
+.profile-card .form-group textarea:focus {
+    outline: none;
+    border-color: #315b46;
+}
+
+.profile-card .primary-btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#profileMessage {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    .profile-section {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .profile-card {
+        padding: 22px;
+    }
+}
+
+/* DASHBOARD PROFILE SUMMARY */
+
+.dashboard-profile {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.dashboard-profile-photo {
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+    border-radius: 50%;
+    background: #e8f0eb;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 35px;
+    overflow: hidden;
+}
+
+.dashboard-profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.dashboard-profile-info {
+    flex: 1;
+}
+
+.dashboard-profile-info h2 {
+    color: #263b32;
+    margin-bottom: 8px;
+}
+
+.dashboard-profile-info p {
+    color: #777;
+}
+
+.dashboard-profile .primary-btn {
+    text-decoration: none;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .dashboard-profile {
+        flex-wrap: wrap;
+        padding: 18px;
+    }
+
+    .dashboard-profile .primary-btn {
+        width: 100%;
+    }
+}
+
+/* ASK THE COMMUNITY */
+
+#questionForm {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#questionForm .form-group {
+    margin-bottom: 20px;
+}
+
+#questionForm label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263b32;
+    font-weight: 600;
+}
+
+#questionForm input,
+#questionForm select,
+#questionForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+#questionForm textarea {
+    resize: vertical;
+}
+
+.question-card {
+    background: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.question-card h3 {
+    color: #263b32;
+    margin-bottom: 12px;
+}
+
+.question-category {
+    display: inline-block;
+    background: #e8f0eb;
+    color: #315b46;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.question-card p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* QUESTION DETAILS PAGE */
+
+.question-details-section {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #315b46;
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.question-details-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.question-details-card h1 {
+    color: #263b32;
+    margin: 15px 0;
+}
+
+.question-details-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.question-date {
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+.answers-section h2 {
+    color: #263b32;
+    margin-bottom: 20px;
+}
+
+.answer-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+/* ANSWER FORM */
+
+#answerForm {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+#answerForm .form-group {
+    margin-bottom: 20px;
+}
+
+#answerForm label {
+    display: block;
+    margin-bottom: 8px;
+    color: #263b32;
+    font-weight: 600;
+}
+
+#answerForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    box-sizing: border-box;
+    resize: vertical;
+}
+/* TOP NAVIGATION BAR */
+
+.top-navbar {
+    width: 100%;
+    min-height: 75px;
+    background: #263b32;
+    padding: 15px 35px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar-links a:hover {
+    color: #a8d5b5;
+}
+
+.navbar-links .logout-btn {
+    background: #4d765e;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.navbar-links .logout-btn:hover {
+    background: #638c73;
+}
+
+/* REMOVE OLD SIDEBAR LAYOUT */
+
+.dashboard-container {
+    display: block;
+}
+
+.dashboard-main {
+    margin-left: 0;
+    width: 100%;
+}
+
+/* RESPONSIVE NAVBAR */
+
+@media (max-width: 900px) {
+
+    .top-navbar {
+        flex-direction: column;
+        gap: 18px;
+        padding: 18px;
+    }
+
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+}
+
+/* =================================
+   LOST & FOUND PAGE
+================================= */
+
+/* Filter buttons */
+
+.lost-found-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 1px solid #34785b;
+    border-radius: 8px;
+    background: white;
+    color: #34785b;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover {
+    background-color: #e8f0eb;
+}
+
+.filter-btn.active {
+    background-color: #34785b;
+    color: white;
+}
+
+/* Report cards */
+
+.report-card {
+    width: 260px;
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: transform 0.2s;
+}
+
+.report-card:hover {
+    transform: translateY(-4px);
+}
+
+.report-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.report-card h3 {
+    color: #285b43;
+    margin-bottom: 10px;
+}
+
+.report-card p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Report status labels */
+
+.report-status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.status-lost {
+    background-color: #fce8e8;
+    color: #b33b3b;
+}
+
+.status-found {
+    background-color: #e5f2e9;
+    color: #286044;
+}
+
+.status-reunited {
+    background-color: #e8f0eb;
+    color: #34785b;
+}
+
+/* Report card buttons */
+
+.report-card button {
+    margin-top: 10px;
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #34785b;
+    color: white;
+    cursor: pointer;
+}
+
+.report-card button:hover {
+    background-color: #285b43;
+}
+
+/* Create Report Form */
+
+#lostFoundForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#lostFoundForm label {
+    color: #263b32;
+    font-weight: 600;
+}
+
+#lostFoundForm input,
+#lostFoundForm select,
+#lostFoundForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+#lostFoundForm textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+#lostFoundForm input:focus,
+#lostFoundForm select:focus,
+#lostFoundForm textarea:focus {
+    outline: none;
+    border-color: #34785b;
+}
+
+#lostFoundForm button {
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#lostFoundForm button[type="submit"] {
+    background-color: #34785b;
+    color: white;
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    .lost-found-filters {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        padding: 9px 13px;
+        font-size: 13px;
+    }
+
+    .report-card {
+        width: 100%;
+    }
+
+    .dashboard-cards {
+        justify-content: center;
+    }
+
+}
+
+/* Delete Report Button */
+
+.delete-report-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.delete-report-btn:hover {
+    background-color: #b02a37;
+}
+/* Mark as Reunited Button */
+
+.reunited-btn {
+    background-color: #34785b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.reunited-btn:hover {
+    background-color: #285b43;
+}
+/* Report action buttons */
+
+.report-card .edit-report-btn,
+.report-card .reunited-btn,
+.report-card .delete-report-btn {
+    display: inline-block;
+    margin: 8px 8px 8px 0;
+    padding: 10px 16px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* =================================
+   PET SERVICES INTERACTIVE MAP
+================================= */
+
+/* Search and filter controls */
+
+#places .places-search {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+#places .places-search input,
+#places .places-search select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: white;
+}
+
+#places .places-search input {
+    flex: 1;
+    min-width: 0;
+}
+
+#places .places-search select {
+    min-width: 190px;
+}
+
+/* Search this area button */
+
+#searchMapBtn {
+    border: none;
+    cursor: pointer;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+#searchMapBtn:hover {
+    background-color: #285b43;
+}
+
+/* Map container */
+
+#petServicesMap {
+    width: 100%;
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    z-index: 1;
+}
+
+/* Loading and status message */
+
+#placesStatus {
+    margin: 15px 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Place cards */
+
+#placesContainer {
+    margin-top: 25px;
+}
+
+#placesContainer .place-card {
+    width: 100%;
+    max-width: none;
+    border: 1px solid #eee;
+}
+
+#placesContainer .place-card h3 {
+    color: #285b43;
+}
+
+#placesContainer .place-card a {
+    color: #34785b;
+    text-decoration: none;
+}
+
+#placesContainer .place-card a:hover {
+    text-decoration: underline;
+}
+
+/* Map popup */
+
+.leaflet-popup-content {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.leaflet-popup-content h3 {
+    color: #285b43;
+    margin-bottom: 8px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    #places .places-search {
+        flex-direction: column;
+    }
+
+    #places .places-search select {
+        width: 100%;
+    }
+
+    #petServicesMap {
+        height: 350px;
+    }
+
+}
+
+/* Delete buttons */
+.delete-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #b02a37;
+}
+
+/* Pet Service Website and Instagram Links */
+
+.place-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.place-link {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.website-link {
+    background-color: #e8f0fe;
+    color: #2457a6;
+}
+
+.website-link:hover {
+    background-color: #d2e3fc;
+}
+
+.instagram-link {
+    background-color: #fce4ec;
+    color: #c2185b;
+}
+
+.instagram-link:hover {
+    background-color: #f8bbd0;
+}
+
+/* Pet Service Information */
+
+.place-address,
+.place-phone {
+    margin: 12px 0;
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.place-phone a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.place-phone a:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
+
+.place-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.place-link {
+    display: inline-block;
+    padding: 9px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.website-link {
+    background-color: #e8f0fe;
+    color: #2457a6;
+}
+
+.website-link:hover {
+    background-color: #d2e3fc;
+}
+
+.instagram-link {
+    background-color: #fce4ec;
+    color: #c2185b;
+}
+
+.instagram-link:hover {
+    background-color: #f8bbd0;
+}

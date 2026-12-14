@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetConnect - Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Top Navigation Bar -->
+    <header class="top-navbar">
+
+        <a href="dashboard.html" class="navbar-logo">
+            🐾 PetConnect
+        </a>
+
+        <nav class="navbar-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#my-pets">My Pets</a>
+            <a href="#ask-community">Ask the Community</a>
+            <a href="#places">Pet Services</a>
+            <a href="lost-found.html">Lost & Found</a>
+            <a href="profile.html">My Profile</a>
+
+            <button class="logout-btn" id="logoutBtn">
+                Log Out
+            </button>
+        </nav>
+
+    </header>
+
+    <!-- Main Dashboard -->
+    <main class="dashboard-main">
+
+        <!-- Welcome -->
+        <section id="dashboard" class="welcome-section">
+            <h1>Welcome to PetConnect! 🐾</h1>
+
+            <p>
+                Connect, share and discover new experiences
+                with your furry friends.
+            </p>
+        </section>
+
+        <!-- User Profile Summary -->
+        <section class="dashboard-profile">
+
+            <div id="dashboardProfilePhoto"
+                 class="dashboard-profile-photo">
+                🐾
+            </div>
+
+            <div class="dashboard-profile-info">
+                <h2 id="dashboardFullname">Welcome, Pet Lover!</h2>
+                <p id="dashboardUsername">@username</p>
+            </div>
+
+            <a href="profile.html" class="primary-btn">
+                Edit Profile
+            </a>
+
+        </section>
+
+        <!-- My Pets -->
+        <section id="my-pets" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>My Pets</h2>
+
+                <button class="add-btn" id="addPetBtn">
+                    + Add Pet
+                </button>
+            </div>
+
+            <!-- Add Pet Form -->
+            <div class="pet-form-card" id="petFormCard" hidden>
+
+                <h3 id="petFormTitle">Add a New Pet</h3>
+
+                <form id="petForm">
+
+                    <label for="petName">Pet Name</label>
+                    <input
+                        type="text"
+                        id="petName"
+                        placeholder="Enter pet name"
+                        required
+                    >
+
+                    <label for="petType">Pet Type</label>
+                    <select id="petType" required>
+                        <option value="">Select animal</option>
+                        <option value="Dog">Dog</option>
+                        <option value="Cat">Cat</option>
+                        <option value="Bird">Bird</option>
+                        <option value="Rabbit">Rabbit</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="petBreed">Breed</label>
+                    <input
+                        type="text"
+                        id="petBreed"
+                        placeholder="Enter breed"
+                    >
+
+                    <label for="petAge">Age</label>
+                    <input
+                        type="number"
+                        id="petAge"
+                        placeholder="Enter age"
+                        min="0"
+                        max="100"
+                        required
+                    >
+
+                    <label for="petPhoto">Pet Photo</label>
+                    <input
+                        type="file"
+                        id="petPhoto"
+                        accept="image/*"
+                    >
+
+                    <button type="submit" class="primary-btn" id="petSubmitBtn">
+                        Save Pet
+                    </button>
+
+                    <button type="button" id="cancelPetBtn">
+                        Cancel
+                    </button>
+
+                    <p id="petMessage"></p>
+
+                </form>
+            </div>
+
+            <!-- Pet Cards -->
+            <div class="dashboard-cards" id="petsContainer"></div>
+
+        </section>
+
+        
+
+        <!-- Ask the Community -->
+        <section id="ask-community" class="dashboard-section">
+
+            <h2>Ask the Community</h2>
+
+            <p>
+                Have a question about your pet?
+                Ask other pet owners and share experiences.
+            </p>
+
+            <form id="questionForm">
+
+                <div class="form-group">
+                    <label for="questionTitle">Question Title</label>
+                    <input
+                        type="text"
+                        id="questionTitle"
+                        placeholder="e.g. How often should I feed my cat?"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="questionCategory">Category</label>
+
+                    <select id="questionCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="Health">Health</option>
+                        <option value="Nutrition">Nutrition</option>
+                        <option value="Behavior & Training">Behavior & Training</option>
+                        <option value="Grooming">Grooming</option>
+                        <option value="General">General</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="questionDescription">
+                        Describe your question
+                    </label>
+
+                    <textarea
+                        id="questionDescription"
+                        rows="4"
+                        placeholder="Explain your question in more detail..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Ask Question
+                </button>
+
+                <p id="questionMessage"></p>
+
+            </form>
+
+            <div id="questionsContainer"></div>
+
+        </section>
+
+        <!-- Pet Services -->
+        <section id="places" class="dashboard-section">
+
+            <h2>Pet Services in Baku</h2>
+
+            <p class="places-intro">
+                Discover pet shops and veterinary clinics around Baku.
+            </p>
+
+            <div class="places-search">
+
+                <input
+                    type="text"
+                    id="placeSearch"
+                    placeholder="Search by name or address..."
+                >
+
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Veterinary Clinic">Veterinary Clinics</option>
+                    <option value="Pet Shop">Pet Shops</option>
+                </select>
+
+            </div>
+
+            <div id="placesContainer" class="places-container"></div>
+
+            <p id="noPlacesMessage" hidden>
+                No places found. Try another search.
+            </p>
+
+        </section>
+
+        <!-- Lost & Found -->
+        <section id="lost-found" class="dashboard-section">
+
+            <div class="section-heading">
+                <h2>Lost & Found Pets</h2>
+
+                <button class="add-btn" id="createReportBtn">
+                    + Create Report
+                </button>
+            </div>
+
+            <!-- Report Categories -->
+            <div class="lost-found-filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All Reports
+                </button>
+
+                <button class="filter-btn" data-filter="lost">
+                    Lost Pets
+                </button>
+
+                <button class="filter-btn" data-filter="found">
+                    Found Pets
+                </button>
+
+                <button class="filter-btn" data-filter="reunited">
+                    Reunited Pets
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="js/dashboard.js"></script>
+    <script src="js/pet-services-data.js"></script>
+    <script src="js/pet-services.js"></script>
+    <script src="js/dashboard-profile.js"></script>
+    <script src="js/ask-community.js"></script>
+    <script src="js/lost-found.js"></script>
+
+</body>
+</html>

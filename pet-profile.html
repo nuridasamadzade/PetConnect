@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetConnect - Pet Profile</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🐾 PetConnect</h2>
+
+            <div class="nav-links">
+                <a href="dashboard.html">Dashboard</a>
+                <a href="index.html">Home</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Pet Profile -->
+    <main class="pet-profile-section">
+
+        <div class="pet-profile-card">
+
+            <div id="petPhotoContainer"></div>
+
+            <h1 id="petName">Pet Name</h1>
+
+            <div class="pet-information">
+
+                <p>
+                    <strong>Type:</strong>
+                    <span id="petType"></span>
+                </p>
+
+                <p>
+                    <strong>Breed:</strong>
+                    <span id="petBreed"></span>
+                </p>
+
+                <p>
+                    <strong>Age:</strong>
+                    <span id="petAge"></span>
+                </p>
+
+            </div>
+
+            <a href="dashboard.html" class="primary-btn">
+                Back to Dashboard
+            </a>
+
+        </div>
+
+    </main>
+
+    <script src="js/pet-profile.js"></script>
+
+</body>
+</html>

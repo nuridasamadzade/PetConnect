@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetConnect - Sign Up</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🐾 PetConnect</h2>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="login.html">Log In</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Registration section -->
+    <main class="login-section">
+
+        <div class="login-card">
+
+            <h1>Create Account</h1>
+
+            <p>Join our pet-loving community!</p>
+
+            <form id="signupForm">
+
+                <!-- Full name -->
+                <label for="fullname">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullname"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <!-- Username -->
+                <label for="username">Username</label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Choose a username"
+                    required
+                >
+
+                <!-- Email -->
+                <label for="email">Email</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <!-- Password -->
+                <label for="password">Password</label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create a password"
+                    minlength="8"
+                    required
+                >
+
+                <!-- Confirm password -->
+                <label for="confirmPassword">Confirm Password</label>
+
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Enter your password again"
+                    required
+                >
+
+                <!-- Submit button -->
+                <button type="submit" class="primary-btn">
+                    Create Account
+                </button>
+
+                <p id="signupMessage"></p>
+
+            </form>
+
+            <p class="register-text">
+                Already have an account?
+                <a href="login.html">Log In</a>
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/signup.js"></script>
+
+</body>
+</html>

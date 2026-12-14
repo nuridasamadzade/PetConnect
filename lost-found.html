@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PetConnect - Lost & Found</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Top Navigation -->
+    <header class="top-navbar">
+
+        <a href="dashboard.html" class="navbar-logo">
+            🐾 PetConnect
+        </a>
+
+        <nav class="navbar-links">
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="dashboard.html#my-pets">My Pets</a>
+
+            <a href="dashboard.html#community">Community</a>
+
+            <a href="dashboard.html#places">Pet Services</a>
+
+            <a href="lost-found.html">Lost & Found</a>
+
+            <a href="profile.html">My Profile</a>
+
+            <button class="logout-btn" id="logoutBtn">
+                Log Out
+            </button>
+
+        </nav>
+
+    </header>
+
+    <main class="dashboard-main">
+
+        <!-- Page Introduction -->
+        <section class="welcome-section">
+
+            <h1>Lost & Found Pets 🐾</h1>
+
+            <p>
+                Help missing pets find their way home.
+                Report lost or found animals and contact
+                with their owners.
+            </p>
+
+        </section>
+
+        <!-- Report Controls -->
+        <section class="dashboard-section">
+
+            <div class="section-heading">
+
+                <h2>Pet Reports</h2>
+
+                <button class="add-btn" id="createReportBtn">
+                    + Create Report
+                </button>
+
+            </div>
+
+            <!-- Report Categories -->
+            <div class="lost-found-filters">
+
+                <button class="filter-btn active"
+                        data-filter="all">
+                    All Reports
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="lost">
+                    Lost Pets
+                </button>
+
+                <button class="filter-btn"
+                        data-filter="found">
+                    Found Pets
+                </button>
+                <button class="filter-btn" data-filter="reunited">
+    Reunited Pets
+</button>
+
+            </div>
+
+            <!-- Search -->
+            <div class="places-search">
+
+                <input
+                    type="text"
+                    id="reportSearch"
+                    placeholder="Search by pet name, breed or location..."
+                >
+
+            </div>
+
+            <!-- Reports Container -->
+            <div id="reportsContainer"
+                 class="dashboard-cards">
+            </div>
+
+            <p id="noReportsMessage" hidden>
+                No reports found.
+            </p>
+
+        </section>
+
+        <!-- Create Report Form -->
+        <section class="dashboard-section"
+                 id="reportFormSection"
+                 hidden>
+
+            <div class="post-form-card">
+
+                <h2 id="reportFormTitle">
+                    Create a Pet Report
+                </h2>
+
+                <p>
+                    Share information about a lost or found pet.
+                </p>
+
+                <form id="lostFoundForm">
+
+                    <!-- Report Type -->
+                    <label for="reportType">Report Type</label>
+
+                    <select id="reportType" required>
+
+                        <option value="">Select report type</option>
+
+                        <option value="lost">Lost Pet</option>
+
+                        <option value="found">Found Pet</option>
+
+                    </select>
+
+                    <!-- Pet Name -->
+                    <label for="petName">Pet Name</label>
+
+                    <input
+                        type="text"
+                        id="petName"
+                        placeholder="Enter pet name"
+                        required
+                    >
+
+                    <!-- Animal Type -->
+                    <label for="animalType">Animal Type</label>
+
+                    <select id="animalType" required>
+
+                        <option value="">Select animal type</option>
+
+                        <option value="Dog">Dog</option>
+
+                        <option value="Cat">Cat</option>
+
+                        <option value="Bird">Bird</option>
+
+                        <option value="Rabbit">Rabbit</option>
+
+                        <option value="Other">Other</option>
+
+                    </select>
+
+                    <!-- Breed -->
+                    <label for="breed">Breed</label>
+
+                    <input
+                        type="text"
+                        id="breed"
+                        placeholder="Enter breed (if known)"
+                    >
+
+                    <!-- Pet Photo -->
+                    <label for="petPhoto">Pet Photo</label>
+
+                    <input
+                        type="file"
+                        id="petPhoto"
+                        accept="image/*"
+                    >
+
+                    <!-- Location -->
+                    <label for="petLocation">Location</label>
+
+                    <input
+                        type="text"
+                        id="petLocation"
+                        placeholder="Where was the pet lost or found?"
+                        required
+                    >
+
+                    <!-- Date -->
+                    <label for="reportDate">Date</label>
+
+                    <input
+                        type="date"
+                        id="reportDate"
+                        required
+                    >
+
+                    <!-- Description -->
+                    <label for="description">Description</label>
+
+                    <textarea
+                        id="description"
+                        rows="4"
+                        placeholder="Describe the pet, its appearance, and any important details..."
+                        required
+                    ></textarea>
+
+                    <!-- Contact Email -->
+                    <label for="contactEmail">Contact Email</label>
+
+                    <input
+                        type="email"
+                        id="contactEmail"
+                        placeholder="example@email.com"
+                        required
+                    >
+
+                    <!-- Contact Phone -->
+                    <label for="contactPhone">Contact Phone</label>
+
+                    <input
+                        type="tel"
+                        id="contactPhone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                    <!-- Form Buttons -->
+                    <div class="form-buttons">
+
+                        <button
+                            type="button"
+                            id="cancelReportBtn"
+                            class="cancel-btn">
+                            Cancel
+                        </button>
+
+                        <button
+                            type="submit"
+                            class="add-btn">
+                            Submit Report
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JavaScript -->
+    <script src="js/lost-found.js"></script>
+
+</body>
+</html>

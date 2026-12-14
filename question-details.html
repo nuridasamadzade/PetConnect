@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Question Details - PetConnect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <section class="question-details-section">
+
+        <a href="dashboard.html#ask-community" class="back-link">
+            ← Back to Ask the Community
+        </a>
+
+        <div class="question-details-card">
+
+            <span id="detailCategory" class="question-category"></span>
+
+            <h1 id="detailTitle"></h1>
+
+            <p id="detailDescription"></p>
+
+            <p id="detailDate" class="question-date"></p>
+
+        </div>
+
+<div class="answers-section">
+
+    <h2>Answers</h2>
+
+    <div id="answersContainer"></div>
+
+    <!-- Add Answer Form -->
+    <form id="answerForm">
+
+        <div class="form-group">
+
+            <label for="answerContent">Your Answer</label>
+
+            <textarea
+                id="answerContent"
+                rows="4"
+                placeholder="Share your advice or experience..."
+                required
+            ></textarea>
+
+        </div>
+
+        <button type="submit" class="primary-btn">
+            Submit Answer
+        </button>
+
+        <p id="answerMessage"></p>
+
+    </form>
+
+</div>
+    </section>
+
+    <script src="js/question-details.js"></script>
+
+</body>
+</html>
